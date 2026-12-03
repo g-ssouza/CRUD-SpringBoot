@@ -45,23 +45,7 @@ O projeto permite criar, listar, buscar, atualizar e deletar produtos, além de 
 
 ---
 
-## Estrutura do Projeto
-src/main/java/com/produtoapi/
-├── controller/
-│ └── ProdutoController.java
-├── model/
-│ └── Produto.java
-├── repository/
-│ └── ProdutoRepository.java
-├── service/
-│ └── ProdutoService.java
-├── client/
-│ └── crud.html
-└── ProjetoSpringApplication.java
 
-Texto
-
----
 
 ## Configuração do Banco de Dados
 
